@@ -1,6 +1,6 @@
 ### Welcome to Dr. Borg's DayZ_Modding wiki!
 
-## Below will be the files / links for anything mentioned in my tutorials.
+# Below will be the files / links for anything mentioned in my tutorials.
 
 ***
 # Ep. 1
