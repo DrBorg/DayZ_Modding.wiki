@@ -12,7 +12,7 @@ MIkero Link: [here](https://mikero.bytex.digital/Downloads)
 
 ***
 ## Ep. 2
-**Summary:** Brief overview of project folder structure and necessary files. <br>
+**Summary:** Overview of project folder structure and necessary files. <br>
 Template File: [here](https://github.com/DrBorg/DayZ_Modding/tree/main/mod_template)
 
 
